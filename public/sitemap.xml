@@ -11,40 +11,4 @@
       <image:title>Eliyah Production — Roots Reggae & Dub for the Soul</image:title>
     </image:image>
   </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#about</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#music</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#sound</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#mission</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#videos</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mbimira.github.io/eliyah-production/#connect</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
 </urlset>
