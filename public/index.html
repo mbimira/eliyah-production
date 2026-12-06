@@ -706,7 +706,53 @@ body.has-track .toast{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px))}
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"Eliyah Production","description":"The home of Eliyah's music: soulful roots reggae, lovers rock, dub and gisirimba.","genre":["Reggae","Roots reggae","Lovers rock","Dub"]}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MusicGroup",
+      "name": "Eliyah Production",
+      "url": "https://mbimira.github.io/eliyah-production/",
+      "logo": "https://mbimira.github.io/eliyah-production/og-cover.jpg",
+      "image": "https://mbimira.github.io/eliyah-production/og-cover.jpg",
+      "description": "The home of Eliyah's music: soulful roots reggae, lovers rock, dub and gisirimba. Plant good seeds. Spread love.",
+      "genre": ["Reggae", "Roots reggae", "Lovers rock", "Dub", "Gisirimba", "Afrobeats", "Amapiano"],
+      "sameAs": [
+        "https://www.youtube.com/@eliyahproduction"
+      ],
+      "foundingLocation": "Phoenix, Arizona, USA"
+    },
+    {
+      "@type": "MusicRecording",
+      "name": "Deer Thirsting for Water",
+      "byArtist": {
+        "@type": "MusicGroup",
+        "name": "Eliyah Production"
+      },
+      "genre": "Roots Reggae",
+      "inLanguage": "en",
+      "isrc": "TBD",
+      "duration": "PT5M51S",
+      "datePublished": "2026-12-01",
+      "url": "https://mbimira.github.io/eliyah-production/",
+      "description": "Roots reggae, dub, Nyabinghi song inspired by Psalm 42:1 and Habakkuk 3:19. A soul's journey through the desert seeking living water.",
+      "keywords": "roots reggae, dub, Nyabinghi, Psalm 42, Christian, worship, hope"
+    },
+    {
+      "@type": "WebSite",
+      "name": "Eliyah Production",
+      "url": "https://mbimira.github.io/eliyah-production/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mbimira.github.io/eliyah-production/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}</script>
 
 <script>
 /* ============ SETTINGS: edit these ============

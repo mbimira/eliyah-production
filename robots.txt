@@ -1,0 +1,12 @@
+# Eliyah Production — robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://mbimira.github.io/eliyah-production/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 10
+
+# Disallow non-public paths
+Disallow: /netlify/
+Disallow: /og-cover-generator.html
