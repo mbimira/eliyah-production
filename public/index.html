@@ -671,6 +671,36 @@ body.has-track .toast{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px))}
     </div>
   </section>
 
+  <section class="section support" id="support" aria-labelledby="support-title" style="background:var(--ink-2)">
+    <div class="wrap">
+      <div class="rv" style="text-align:center;max-width:40rem;margin:0 auto">
+        <p class="eyebrow">Support the Work</p>
+        <h2 id="support-title">Plant Good Seeds</h2>
+        <p class="lead" style="margin-top:.5rem;color:var(--paper-2)">Your gift keeps the music flowing — every dollar funds studio time, mixing, and new releases.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:3rem;align-items:center;justify-content:center;margin-top:2.5rem">
+        <!-- Cash App Donation QR -->
+        <div style="flex:0 0 240px;text-align:center">
+          <a href="https://cash.app/$MichaelBimira" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-block">
+            <img src="/cashapp-qr.svg" alt="Cash App donation" width="240" height="240" style="filter:drop-shadow(0 0 20px rgba(255,176,0,.6));transition:transform .3s,filter .3s" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'"/>
+          </a>
+          <p style="margin-top:1rem;font-family:var(--font-mono);font-size:.9rem;color:var(--amber);font-weight:600">$MichaelBimira</p>
+        </div>
+        <!-- Future: other platforms -->
+        <div style="flex:1;min-width:280px;text-align:center">
+          <p style="color:var(--paper-2);margin-bottom:1rem">More ways to support coming soon:</p>
+          <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:.6">
+            <span style="padding:.5rem 1rem;border:1px solid var(--line);border-radius:6px;font-size:.85rem">Venmo</span>
+            <span style="padding:.5rem 1rem;border:1px solid var(--line);border-radius:6px;font-size:.85rem">PayPal</span>
+            <span style="padding:.5rem 1rem;border:1px solid var(--line);border-radius:6px;font-size:.85rem">Ko-fi</span>
+            <span style="padding:.5rem 1rem;border:1px solid var(--line);border-radius:6px;font-size:.85rem">Crypto</span>
+          </div>
+        </div>
+      </div>
+      <p style="text-align:center;margin-top:2rem;font-size:.85rem;color:var(--paper-3)">All donations go directly to music production. Thank you for believing in the message.</p>
+    </div>
+  </section>
+
   <section class="section connect" id="connect" aria-labelledby="connect-title">
     <div class="wrap">
       <div class="connect-grid">
@@ -694,19 +724,10 @@ body.has-track .toast{bottom:calc(5.6rem + env(safe-area-inset-bottom,0px))}
             <li><a href="#" data-link="spotify">Spotify <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
             <li><a href="#" data-link="apple">Apple Music <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
           </ul>
-          <!-- YouTube Subscribe + Cash App QR side by side -->
-          <div style="display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start;justify-content:center;margin-top:1.5rem">
-            <!-- YouTube Subscribe Button -->
-            <div style="flex:1;min-width:280px">
-              <script src="https://apis.google.com/js/platform.js" async defer></script>
-              <div class="g-ytsubscribe" data-channelid="UCPFL1Z7T0UpbhWqPamnnPaA" data-layout="full" data-count="default"></div>
-            </div>
-            <!-- Cash App Donation QR -->
-            <div style="flex:0 0 200px;text-align:center">
-              <a href="https://cash.app/$MichaelBimira" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-block">
-                <img src="/cashapp-qr.svg" alt="Cash App donation" width="200" height="200" style="filter:drop-shadow(0 0 16px rgba(255,176,0,.5));transition:transform .2s,filter .2s" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"/>
-              </a>
-            </div>
+          <!-- YouTube Subscribe Button -->
+          <div style="margin-top:1.5rem">
+            <script src="https://apis.google.com/js/platform.js" async defer></script>
+            <div class="g-ytsubscribe" data-channelid="UCPFL1Z7T0UpbhWqPamnnPaA" data-layout="full" data-count="default"></div>
           </div>
         </div>
       </div>
